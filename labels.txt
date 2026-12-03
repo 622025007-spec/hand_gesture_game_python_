@@ -1,0 +1,4 @@
+0 lompat
+1 kiri
+2 kanan
+3 diam
